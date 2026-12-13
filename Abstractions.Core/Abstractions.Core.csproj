@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>selaskar.$(MSBuildProjectName)</AssemblyName>
+    <RootNamespace>selaskar.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
+
+    <!-- NuGet-related -->
+    <IsPackable>true</IsPackable>
+    <Version>1.0.6-alpha</Version>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>
+    <Description>The core library of the open-source, high-level, re-usable .NET classes.</Description>
+    <PackageProjectUrl>https://github.com/users/selaskar/projects/2</PackageProjectUrl>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="docs\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

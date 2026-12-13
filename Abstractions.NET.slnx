@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Abstractions.Core.Tests/Abstractions.Core.Tests.csproj" Id="7c16d7b4-b2d4-4dcc-87ba-57fd07c802f6" />
+  <Project Path="Abstractions.Core/Abstractions.Core.csproj" />
+</Solution>
